@@ -1,0 +1,67 @@
+name: cobrex
+description: Aplicación móvil para gestión de deudas de personas. Funciona offline.
+version: 1.0.0+1
+publish_to: 'none'
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+  cupertino_icons: ^1.0.8
+  google_fonts: ^6.2.1
+
+  # Estado
+  flutter_riverpod: ^2.6.1
+
+  # Base de datos local (offline)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Utilidades
+  uuid: ^4.5.1
+  intl: ^0.20.2
+  path_provider: ^2.1.5
+  pdf: ^3.11.3
+  open_file: ^3.5.11
+  share_plus: ^12.0.1
+  flutter_local_notifications: ^20.1.0
+  timezone: ^0.10.1
+  flutter_native_splash: ^2.4.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/Icono.png"
+  remove_alpha_ios: true
+  min_sdk_android: 21
+
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/images/logo.png
+  android_12:
+    color: "#FFFFFF"
+    image: assets/images/logo.png
+  ios: true
+  android: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - fonts/
+
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: fonts/Roboto-Regular.ttf
